@@ -2,6 +2,10 @@
 <h3 align="center">Data Analyst | RPA Developer</h3>
 <h4 align="center">Undergraduate student in Information Systems and Control Automation Engineering</h4>
 
+<p align="center">
+  <img src="./Lucas_Goncalves_banner.gif" width="100%" />
+</p>
+
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ERLUC&theme=tokyonight" />
 </div>
