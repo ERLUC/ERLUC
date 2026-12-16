@@ -1,5 +1,6 @@
-<h1 align="center">Seth Bezzoni</h1>
+<h1 align="center">Lucas F. Gonçalves</h1>
 <h3 align="center">Data Analyst | RPA Developer</h3>
+<h3 align="center">UFMG</h3>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ERLUC&theme=tokyonight" />
@@ -7,7 +8,7 @@
 
 ---
 
-## 🚀 Tecnologias
+## Tecnologias
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,css,js,git,github,vscode" />
@@ -18,7 +19,7 @@
 </p>
 ---
 
-## 📊 Estatísticas
+## Estatísticas
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ERLUC&show_icons=true&theme=tokyonight"/>
@@ -27,7 +28,7 @@
 
 ---
 
-## 🏆 Contribuições
+## Contribuições
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ERLUC/ERLUC/output/github-contribution-grid-snake.svg" />
@@ -35,7 +36,7 @@
 
 ---
 
-## 📫 Contato
+## Contato
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucasfernandesgonçalves">
