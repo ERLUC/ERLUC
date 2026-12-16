@@ -6,7 +6,6 @@
   <img src="https://streak-stats.demolab.com?user=ERLUC&theme=tokyonight" />
 </div>
 
----
 
 ## Technologies
 
@@ -16,7 +15,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/🤖UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" />
 </p>
----
 
 ## GitHub Statistics
 
@@ -25,7 +23,6 @@
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ERLUC&layout=compact&theme=tokyonight"/>
 </div>
 
----
 
 ## Contributions
 
