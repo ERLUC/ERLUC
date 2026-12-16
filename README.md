@@ -12,7 +12,10 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,css,js,git,github,vscode" />
 </p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
+</p>
 ---
 
 ## 📊 Estatísticas
