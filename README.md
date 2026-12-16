@@ -28,7 +28,7 @@
 
 ---
 
-## Contribuições
+## Contributions
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ERLUC/ERLUC/output/github-contribution-grid-snake.svg" />
@@ -36,7 +36,7 @@
 
 ---
 
-## Contributions
+## Contacts
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucasfernandesgonçalves">
