@@ -11,7 +11,7 @@
 ## Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,css,js,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,sqlite,css,js,git,github,vscode" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" />
