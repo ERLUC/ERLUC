@@ -14,7 +14,7 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,sqlite,css,html,js,git,github,vscode" />
-  <img src="https://cdn.simpleicons.org/uipath" alt="UiPath" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/uipath" alt="UiPath" width="50" height="50"/>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/🤖UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" />
