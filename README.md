@@ -18,7 +18,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/🤖UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" />
 </p>
-
+<img src="https://cdn.simpleicons.org/uipath" alt="UiPath" width="40" height="40"/>
 ## GitHub Statistics
 
 <div align="center">
