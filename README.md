@@ -16,7 +16,7 @@
   <img src="https://skillicons.dev/icons?i=python,sqlite,css,html,js,git,github,vscode" />
   <img src="https://cdn.simpleicons.org/uipath" alt="UiPath" width="48" height="48"/>
   <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" alt="Power BI" width="40" height="40"/>
-  <img src="https://github.com/microsoft/PowerPlatformConnectors/raw/dev/resources/powerautomate.png" alt="Power Automate" width="40" height="40"/>
+  <img src="https://learn.microsoft.com/media/logos/logo_power-automate.svg" alt="Power Automate" width="40" height="40"/>
 </p>
 
 ## GitHub Statistics
