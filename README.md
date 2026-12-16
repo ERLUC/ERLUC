@@ -8,7 +8,7 @@
 
 ---
 
-## Tecnologias
+## Technologies
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,css,js,git,github,vscode" />
@@ -19,7 +19,7 @@
 </p>
 ---
 
-## Estatísticas
+## GitHub Statistics
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ERLUC&show_icons=true&theme=tokyonight"/>
@@ -36,7 +36,7 @@
 
 ---
 
-## Contato
+## Contributions
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucasfernandesgonçalves">
