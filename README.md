@@ -30,7 +30,7 @@
 ## 🏆 Contribuições
 
 <p align="center">
-  <img src="https://github.com/ERLUC/ERLUC/blob/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/ERLUC/ERLUC/output/github-contribution-grid-snake.svg" />
 </p>
 
 ---
