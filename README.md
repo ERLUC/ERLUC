@@ -1,8 +1,5 @@
 <h1 align="center">Lucas F. Gonçalves</h1>
 <p align="center">
-  <img src="./Welcome.gif" width="100%" />
-</p>
-<p align="center">
   <img src="./Lucas_Goncalves_banner_atualizado.gif" width="100%" />
 </p>
 
