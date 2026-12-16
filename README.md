@@ -1,6 +1,6 @@
 <h1 align="center">Lucas F. Gonçalves</h1>
 <h3 align="center">Data Analyst | RPA Developer</h3>
-<h3 align="center">UFMG</h3>
+<h4 align="center">Undergraduate student in Information Systems</h4>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ERLUC&theme=tokyonight" />
