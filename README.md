@@ -16,7 +16,6 @@
   <img src="https://skillicons.dev/icons?i=python,anaconda,sqlite,css,html,js,git,github,vscode" />
   <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" alt="Power BI" width="48" height="48"/>
   <img src="https://cdn.simpleicons.org/uipath" alt="UiPath" width="48" height="48"/>
-  <img src="https://cdn.simpleicons.org/amazonaws" alt="AWS" width="40"/>
 </p>
 
 ## GitHub Statistics
